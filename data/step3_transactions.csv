@@ -1,0 +1,11 @@
+date,type,category,description,amount,memo
+2026-01-01,expense,Food,Lunch,-12000,weekday
+2026-01-02,expense,Food,Coffee,-4500,morning
+2026-01-03,income,Salary,Pay,3500000,monthly
+2026-01-04,expense,Utilities,Electricity,-90000,bill
+2026-01-05,expense,Rent,Studio rent,-50000,monthly
+2026-01-06,expense,Etc,Notebook,-1800,stationery
+2026-02-01,income,Salary,Pay,3600000,monthly
+2026-02-02,expense,Rent,Studio rent,-150000,monthly
+2026-02-03,expense,Food,Groceries,-60000,weekly
+

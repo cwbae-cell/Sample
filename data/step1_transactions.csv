@@ -1,0 +1,6 @@
+date,type,category,description,amount,memo
+2026-01-01,expense,Food,Lunch,-12000,weekday
+2026-01-02,expense,Food,Coffee,-4500,morning
+2026-01-03,income,Salary,Pay,3500000,monthly
+2026-01-04,expense,Etc,,-1000,empty description
+
